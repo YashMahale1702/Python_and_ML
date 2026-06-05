@@ -1,0 +1,12 @@
+Assignment
+List
+Tuple
+Dict
+Set
+Packages
+exceptions
+File handling
+OOPS concepts
+
+Data analysis:
+Numpy , Pandas, Matplotlib.pyplot, Seaborn
